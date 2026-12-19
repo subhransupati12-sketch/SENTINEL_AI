@@ -1,0 +1,21 @@
+[
+  "backend/tests/test_core.py::test_azure_collector_normalizes_rows_without_exposing_token",
+  "backend/tests/test_core.py::test_coordinator_builds_structured_report_from_agent_plans",
+  "backend/tests/test_core.py::test_correlator_does_not_claim_missing_sources_are_confirmed",
+  "backend/tests/test_core.py::test_database_agent_creates_plan_from_saturation_evidence",
+  "backend/tests/test_core.py::test_database_agent_surfaces_unavailable_database_without_fabricating_metrics",
+  "backend/tests/test_core.py::test_gcp_collector_normalizes_entries_with_authenticated_session",
+  "backend/tests/test_core.py::test_google_model_builder_supports_vertex_with_gcp_api_key",
+  "backend/tests/test_core.py::test_incident_input_validation",
+  "backend/tests/test_core.py::test_incident_rest_api_with_isolated_sqlite_storage",
+  "backend/tests/test_core.py::test_infrastructure_agent_plan_is_grounded_in_measured_metric",
+  "backend/tests/test_core.py::test_langgraph_runs_five_agents_and_aggregates_report",
+  "backend/tests/test_core.py::test_log_agent_builds_suggestions_from_each_error_event",
+  "backend/tests/test_core.py::test_log_reader_detects_error_and_warning",
+  "backend/tests/test_core.py::test_log_reader_merges_local_and_cloud_events",
+  "backend/tests/test_core.py::test_log_reader_reports_unavailable_source",
+  "backend/tests/test_core.py::test_log_secret_redaction_and_per_event_fallback_suggestions",
+  "backend/tests/test_core.py::test_postgres_monitor_without_configuration_returns_unavailable",
+  "backend/tests/test_core.py::test_report_uses_agent_evidence_and_labels_hypothesis",
+  "backend/tests/test_core.py::test_structured_agent_finding_rejects_out_of_range_confidence"
+]
